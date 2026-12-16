@@ -37,7 +37,7 @@ var emails = [
 ];
 
 var urls=[
-	'jcsotocaz.cc', 
+	'gouhhnqb.cc', 
 ];                                                                                                                  
 
 var JumpPage="https://cgbgw.com";
